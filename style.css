@@ -1,0 +1,72 @@
+.hayvonlar{
+    color: red;
+}
+.me{
+    color: green;
+    font-size: 25px;
+}
+
+.you{
+    background-color: rgb(167, 167, 213);
+  color: rgb(41, 41, 132);
+    text-align: center;
+    margin-top: 55px color red;
+    border-radius: 23px color;
+    border: 5px;
+    padding: 5px;
+    margin-top: 10px;
+    border:2px solid red;
+
+    
+}
+.sen{
+    background-color: yellow;
+    color: green;
+    text-align: center;
+    font-size: 20px;
+}
+.shi{
+    background-color: yellow;
+    color: green;
+    font-size: 20px;
+    text-align: center;
+}
+
+.k{
+    color: green;
+}
+.ABD{
+    width: 60px;
+    color:white;
+    background-color: rgb(101, 101, 212);
+}
+.NIMA{
+    color: green;
+}
+.THERE{
+    width: 50px;
+    background-color: rgb(75, 75, 202);
+    color: white;
+}
+.sho{
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+
+.Y{
+    background-color: blue;
+}
+.Q{
+    background-color: red;
+}
+.K{
+    background-color: green;
+}
+.R{
+    background-color: red;
+}
+.Q{
+    background-color: aqua;
+}
+
